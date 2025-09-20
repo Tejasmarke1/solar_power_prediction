@@ -26,7 +26,7 @@ def get_lat_lon(city):
     return None, None
 
 # Function to fetch NASA POWER data
-def fetch_nasa_power_data(lat, lon, start_date="20240101", end_date="20241231"):
+def fetch_nasa_power_data(lat, lon, start_date="20200101", end_date="20241231"):
     base_url = "https://power.larc.nasa.gov/api/temporal/daily/point"
     params = {
         "parameters": "ALLSKY_SFC_SW_DWN,T2M,WS2M,RH2M,CLRSKY_KT",
